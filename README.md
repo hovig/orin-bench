@@ -21,7 +21,52 @@ Field and operations teams ask questions of proprietary maintenance and subsurfa
 | Cost per query vs cloud | `--hw-cost --watts` and `--cloud-in --cloud-out` |
 
 ## Steps on the Jetson
+> <u><b>Before running, check manually for CUDA installations:</b></u>:
+
+```bash
+hostname -I
+whoami
+ssh <username>@<jetson-ip-address>
+ls /usr/local | grep -i cuda
+dpkg -l | grep -i cuda | head
+
+# Check for the runtime packages `nvidia-l4t-cuda*` and `cuda-*` are installed. There's no toolkit, so no nvcc and no /usr/local/cuda. That confirms an issue:
+
+apt-cache search cuda-toolkit
+apt-cache policy nvidia-jetpack
+
+# Then install whichever exists. Likely candidates on JetPack 7 are cuda-toolkit-13-0 or the nvidia-jetpack metapackage:
+
+sudo apt-get install -y cuda-toolkit-13-0   # use the exact name from the search
+# or
+sudo apt-get install -y nvidia-jetpack
+
+df -h /
+ls /usr/local | grep -i cuda
+/usr/local/cuda/bin/nvcc --version
+ps -fp 20354
+# When that returns nothing, it's done.
+```
+
 1. `bash jetson_setup.sh` (builds llama.cpp with CUDA, prints the server command).
+
+```bash
+# or build directly:
+export PATH=/usr/local/cuda/bin:$PATH
+cd llama.cpp            # the folder the script already cloned
+rm -rf build
+cmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=87
+cmake --build build --config Release -j2
+
+# The -j2 is deliberate. The Nano has 8GB shared RAM + 256GB added, and more parallel jobs can run out of memory. The build takes a while.
+# When it finishes, check that it worked:
+
+ls build/bin/llama-server
+
+# Then start the server:
+./build/bin/llama-server -hf bartowski/Llama-3.2-3B-Instruct-GGUF:Q4_K_M -ngl 99 -c 8192 --parallel 4 --host 127.0.0.1 --port 8080
+```
+
 2. Start `llama-server` (command printed by the script).
 3. `python3 gen_data.py`
 4. `tegrastats --interval 1000 --logfile tegrastats.log &` then:
