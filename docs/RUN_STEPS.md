@@ -94,3 +94,13 @@ Plug the network back in. Then get power and peak memory:
 grep -o 'VDD_IN [0-9]*mW' tegrastats-offline.log | awk '{s+=$2;n++;if($2>m)m=$2} END{printf "avg %.1f W, max %.1f W\n", s/n/1000, m/1000}'
 grep -o 'RAM [0-9]*/' tegrastats-offline.log | tr -dc '0-9\n' | sort -n | tail -1
 ```
+
+<hr/>
+
+
+## > Self-test without a model
+```
+python3 gen_data.py
+python3 mock_server.py 8099 &
+python3 bench.py --base-url http://127.0.0.1:8099/v1 --label selftest
+```

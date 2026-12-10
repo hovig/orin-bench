@@ -49,9 +49,3 @@ Same model family and quantization (for the like-for-like test), same data and s
 - vLLM on ROCm: `--base-url http://127.0.0.1:8000/v1`
 - Compare Ryzen AI Max+ PRO 128GB (large models, capacity per dollar) against Radeon AI PRO R9700 (concurrency, throughput).
 
-## Self-test without a model
-```
-python3 gen_data.py
-python3 mock_server.py 8099 &
-python3 bench.py --base-url http://127.0.0.1:8099/v1 --label selftest
-```
