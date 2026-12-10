@@ -22,3 +22,17 @@ concurrency | ttft p50/p95 (s) | user tok/s | agg tok/s | hit | acc | errors
 - The answers are short (about 12 tokens), so the tok/s figures are a bit noisy.
 - This stops at 4 users because the server has 4 slots. It isn't the Nano's limit.
 
+```json
+python3 bench.py --label orin-nano-offline --model local
+kill %1
+[orin-nano-offline] warm-up...
+{"concurrency": 1, "requests": 24, "errors": 0, "wall_s": 12.2, "ttft_p50_s": 0.08, "ttft_p95_s": 0.087, "lat_p50_s": 0.567, "lat_p95_s": 0.682, "user_decode_tps": 29.6, "agg_tps": 24.43, "queries_per_min": 118.07, "retrieval_hit": 1.0, "accuracy": 1.0, "avg_in_tokens": 312.8, "avg_out_tokens": 12.4}
+{"concurrency": 2, "requests": 24, "errors": 0, "wall_s": 10.22, "ttft_p50_s": 0.154, "ttft_p95_s": 0.162, "lat_p50_s": 0.832, "lat_p95_s": 1.427, "user_decode_tps": 19.92, "agg_tps": 29.15, "queries_per_min": 140.87, "retrieval_hit": 1.0, "accuracy": 1.0, "avg_in_tokens": 312.8, "avg_out_tokens": 12.4}
+{"concurrency": 4, "requests": 24, "errors": 0, "wall_s": 5.03, "ttft_p50_s": 0.17, "ttft_p95_s": 0.286, "lat_p50_s": 0.772, "lat_p95_s": 1.177, "user_decode_tps": 23.31, "agg_tps": 59.06, "queries_per_min": 286.37, "retrieval_hit": 1.0, "accuracy": 1.0, "avg_in_tokens": 312.8, "avg_out_tokens": 12.4}
+
+saved results/orin-nano-offline-20261210-143045.json and results/orin-nano-offline-20261210-143045.csv
+concurrency | ttft p50/p95 (s) | user tok/s | agg tok/s | hit | acc | errors
+          1 |   0.08/0.087  |       29.6 |     24.43 | 1.0 | 1.0 | 0
+          2 |  0.154/0.162  |      19.92 |     29.15 | 1.0 | 1.0 | 0
+          4 |   0.17/0.286  |      23.31 |     59.06 | 1.0 | 1.0 | 0
+```

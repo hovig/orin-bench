@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "label": "orin-nano-offline",
+    "model": "local",
+    "base_url": "http://127.0.0.1:8080/v1",
+    "time": "20261210-143045",
+    "host": "ylinkmanager",
+    "machine": "aarch64",
+    "docs": 150,
+    "top_k": 3,
+    "max_tokens": 64
+  },
+  "rows": [
+    {
+      "concurrency": 1,
+      "requests": 24,
+      "errors": 0,
+      "wall_s": 12.2,
+      "ttft_p50_s": 0.08,
+      "ttft_p95_s": 0.087,
+      "lat_p50_s": 0.567,
+      "lat_p95_s": 0.682,
+      "user_decode_tps": 29.6,
+      "agg_tps": 24.43,
+      "queries_per_min": 118.07,
+      "retrieval_hit": 1.0,
+      "accuracy": 1.0,
+      "avg_in_tokens": 312.8,
+      "avg_out_tokens": 12.4
+    },
+    {
+      "concurrency": 2,
+      "requests": 24,
+      "errors": 0,
+      "wall_s": 10.22,
+      "ttft_p50_s": 0.154,
+      "ttft_p95_s": 0.162,
+      "lat_p50_s": 0.832,
+      "lat_p95_s": 1.427,
+      "user_decode_tps": 19.92,
+      "agg_tps": 29.15,
+      "queries_per_min": 140.87,
+      "retrieval_hit": 1.0,
+      "accuracy": 1.0,
+      "avg_in_tokens": 312.8,
+      "avg_out_tokens": 12.4
+    },
+    {
+      "concurrency": 4,
+      "requests": 24,
+      "errors": 0,
+      "wall_s": 5.03,
+      "ttft_p50_s": 0.17,
+      "ttft_p95_s": 0.286,
+      "lat_p50_s": 0.772,
+      "lat_p95_s": 1.177,
+      "user_decode_tps": 23.31,
+      "agg_tps": 59.06,
+      "queries_per_min": 286.37,
+      "retrieval_hit": 1.0,
+      "accuracy": 1.0,
+      "avg_in_tokens": 312.8,
+      "avg_out_tokens": 12.4
+    }
+  ]
+}

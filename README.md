@@ -3,8 +3,8 @@
 
 ## What this proves, and what it does not
 - Proves: a working local RAG pipeline, a repeatable harness, and a real **CUDA edge baseline** (latency, throughput, concurrency, accuracy, offline behavior, cost per query).
-- Does not prove: anything about AMD silicon. The Orin Nano has 8 GB shared memory, so it only runs ~3B-class models. Say this plainly.
-- The same harness runs unchanged against AMD: only `--base-url` and `--model` change. That is the point of the AMD proposal.
+- Does not prove: anything about AMD silicon. The Orin Nano has 8GB shared memory, so it only runs ~3B-class models. 
+- The same harness runs unchanged against AMD: only `--base-url` and `--model` change. 
 
 ## Scenario
 Field and operations teams ask questions of proprietary maintenance and subsurface documents. Data cannot go to a public cloud, and sites may have weak connectivity. All data here is synthetic.
@@ -58,7 +58,7 @@ rm -rf build
 cmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=87
 cmake --build build --config Release -j2
 
-# The -j2 is deliberate. The Nano has 8GB shared RAM + 256GB added, and more parallel jobs can run out of memory. The build takes a while.
+# The -j2 is deliberate. The Nano has 8GB shared RAM, and more parallel jobs can run out of memory. The build takes a while.
 # When it finishes, check that it worked:
 
 ls build/bin/llama-server
@@ -121,7 +121,7 @@ grep -o 'RAM [0-9]*/' tegrastats-offline.log | tr -dc '0-9\n' | sort -n | tail -
 ## Fairness rules for the AMD run
 Same model family and quantization (for the like-for-like test), same data and seed, same `--top-k` and `--max-tokens`, temperature 0, same concurrency levels. Then add a second run with a larger model that only the 128 GB box can hold.
 
-## AMD run (when you have access)
+## AMD run (proposed)
 - Lemonade: `--base-url http://127.0.0.1:13305/api/v1 --model <model name from lemonade list>`
 - vLLM on ROCm: `--base-url http://127.0.0.1:8000/v1`
 - Compare Ryzen AI Max+ PRO 128GB (large models, capacity per dollar) against Radeon AI PRO R9700 (concurrency, throughput).

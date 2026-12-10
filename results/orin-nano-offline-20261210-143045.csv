@@ -1,0 +1,4 @@
+accuracy,agg_tps,avg_in_tokens,avg_out_tokens,concurrency,errors,lat_p50_s,lat_p95_s,queries_per_min,requests,retrieval_hit,ttft_p50_s,ttft_p95_s,user_decode_tps,wall_s
+1.0,24.43,312.8,12.4,1,0,0.567,0.682,118.07,24,1.0,0.08,0.087,29.6,12.2
+1.0,29.15,312.8,12.4,2,0,0.832,1.427,140.87,24,1.0,0.154,0.162,19.92,10.22
+1.0,59.06,312.8,12.4,4,0,0.772,1.177,286.37,24,1.0,0.17,0.286,23.31,5.03
