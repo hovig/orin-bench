@@ -4,7 +4,7 @@
     "model": "local",
     "base_url": "http://127.0.0.1:8080/v1",
     "time": "20261210-140238",
-    "host": "ylinkmanager",
+    "host": "<hostname>",
     "machine": "aarch64",
     "docs": 150,
     "top_k": 3,
