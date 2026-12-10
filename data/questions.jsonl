@@ -1,0 +1,150 @@
+{"q": "Which lubricant grade does V-254 use?", "expected": "ISO VG 32", "doc_id": "D0000"}
+{"q": "What is the seal bolt torque for K-319?", "expected": "51 Nm", "doc_id": "D0001"}
+{"q": "What is the seal bolt torque for K-534?", "expected": "112 Nm", "doc_id": "D0002"}
+{"q": "What is the seal bolt torque for P-326?", "expected": "111 Nm", "doc_id": "D0003"}
+{"q": "What is the vibration alarm limit for K-415?", "expected": "5.6 mm/s", "doc_id": "D0004"}
+{"q": "What is the seal bolt torque for P-660?", "expected": "112 Nm", "doc_id": "D0005"}
+{"q": "What is the vibration alarm limit for V-576?", "expected": "9.0 mm/s", "doc_id": "D0006"}
+{"q": "What is the maximum operating pressure of P-688?", "expected": "154 bar", "doc_id": "D0007"}
+{"q": "Which lubricant grade does P-624 use?", "expected": "ISO VG 46", "doc_id": "D0008"}
+{"q": "What is the vibration alarm limit for P-882?", "expected": "11.2 mm/s", "doc_id": "D0009"}
+{"q": "What is the seal bolt torque for P-960?", "expected": "74 Nm", "doc_id": "D0010"}
+{"q": "Which lubricant grade does K-797 use?", "expected": "ISO VG 68", "doc_id": "D0011"}
+{"q": "What is the vibration alarm limit for V-272?", "expected": "4.5 mm/s", "doc_id": "D0012"}
+{"q": "Which lubricant grade does C-507 use?", "expected": "ISO VG 100", "doc_id": "D0013"}
+{"q": "Which lubricant grade does C-938 use?", "expected": "ISO VG 68", "doc_id": "D0014"}
+{"q": "How often must C-184 be inspected?", "expected": "6 months", "doc_id": "D0015"}
+{"q": "What is the maximum operating pressure of K-286?", "expected": "92 bar", "doc_id": "D0016"}
+{"q": "What is the maximum operating pressure of K-679?", "expected": "52 bar", "doc_id": "D0017"}
+{"q": "Which lubricant grade does K-501 use?", "expected": "ISO VG 100", "doc_id": "D0018"}
+{"q": "How often must C-168 be inspected?", "expected": "12 months", "doc_id": "D0019"}
+{"q": "How often must P-680 be inspected?", "expected": "18 months", "doc_id": "D0020"}
+{"q": "Which lubricant grade does C-728 use?", "expected": "ISO VG 46", "doc_id": "D0021"}
+{"q": "Which lubricant grade does P-218 use?", "expected": "ISO VG 100", "doc_id": "D0022"}
+{"q": "What is the maximum operating pressure of P-867?", "expected": "209 bar", "doc_id": "D0023"}
+{"q": "What is the maximum operating pressure of C-640?", "expected": "57 bar", "doc_id": "D0024"}
+{"q": "What is the maximum operating pressure of P-812?", "expected": "152 bar", "doc_id": "D0025"}
+{"q": "How often must C-727 be inspected?", "expected": "6 months", "doc_id": "D0026"}
+{"q": "What is the seal bolt torque for V-848?", "expected": "43 Nm", "doc_id": "D0027"}
+{"q": "What is the maximum operating pressure of E-927?", "expected": "113 bar", "doc_id": "D0028"}
+{"q": "How often must C-445 be inspected?", "expected": "12 months", "doc_id": "D0029"}
+{"q": "What is the seal bolt torque for P-954?", "expected": "89 Nm", "doc_id": "D0030"}
+{"q": "Which lubricant grade does V-188 use?", "expected": "ISO VG 100", "doc_id": "D0031"}
+{"q": "What is the vibration alarm limit for P-254?", "expected": "9.0 mm/s", "doc_id": "D0032"}
+{"q": "What is the vibration alarm limit for C-661?", "expected": "5.6 mm/s", "doc_id": "D0033"}
+{"q": "How often must E-992 be inspected?", "expected": "6 months", "doc_id": "D0034"}
+{"q": "What is the maximum operating pressure of K-433?", "expected": "159 bar", "doc_id": "D0035"}
+{"q": "What is the vibration alarm limit for K-934?", "expected": "9.0 mm/s", "doc_id": "D0036"}
+{"q": "How often must E-895 be inspected?", "expected": "18 months", "doc_id": "D0037"}
+{"q": "What is the seal bolt torque for K-842?", "expected": "111 Nm", "doc_id": "D0038"}
+{"q": "What is the seal bolt torque for P-673?", "expected": "71 Nm", "doc_id": "D0039"}
+{"q": "What is the seal bolt torque for K-128?", "expected": "96 Nm", "doc_id": "D0040"}
+{"q": "What is the vibration alarm limit for V-563?", "expected": "11.2 mm/s", "doc_id": "D0041"}
+{"q": "Which lubricant grade does K-307 use?", "expected": "ISO VG 46", "doc_id": "D0042"}
+{"q": "How often must P-787 be inspected?", "expected": "12 months", "doc_id": "D0043"}
+{"q": "What is the maximum operating pressure of V-246?", "expected": "246 bar", "doc_id": "D0044"}
+{"q": "How often must E-266 be inspected?", "expected": "6 months", "doc_id": "D0045"}
+{"q": "What is the maximum operating pressure of E-300?", "expected": "101 bar", "doc_id": "D0046"}
+{"q": "What is the seal bolt torque for E-820?", "expected": "89 Nm", "doc_id": "D0047"}
+{"q": "How often must P-907 be inspected?", "expected": "3 months", "doc_id": "D0048"}
+{"q": "How often must V-873 be inspected?", "expected": "12 months", "doc_id": "D0049"}
+{"q": "What is the maximum operating pressure of V-191?", "expected": "34 bar", "doc_id": "D0050"}
+{"q": "What is the seal bolt torque for P-749?", "expected": "73 Nm", "doc_id": "D0051"}
+{"q": "What is the seal bolt torque for P-564?", "expected": "83 Nm", "doc_id": "D0052"}
+{"q": "How often must K-826 be inspected?", "expected": "3 months", "doc_id": "D0053"}
+{"q": "What is the maximum operating pressure of V-743?", "expected": "155 bar", "doc_id": "D0054"}
+{"q": "What is the seal bolt torque for V-455?", "expected": "72 Nm", "doc_id": "D0055"}
+{"q": "How often must K-586 be inspected?", "expected": "12 months", "doc_id": "D0056"}
+{"q": "How often must K-415 be inspected?", "expected": "6 months", "doc_id": "D0057"}
+{"q": "How often must P-957 be inspected?", "expected": "3 months", "doc_id": "D0058"}
+{"q": "Which lubricant grade does P-186 use?", "expected": "ISO VG 68", "doc_id": "D0059"}
+{"q": "What is the maximum operating pressure of C-261?", "expected": "134 bar", "doc_id": "D0060"}
+{"q": "What is the maximum operating pressure of C-135?", "expected": "75 bar", "doc_id": "D0061"}
+{"q": "What is the maximum operating pressure of P-586?", "expected": "148 bar", "doc_id": "D0062"}
+{"q": "What is the seal bolt torque for P-370?", "expected": "58 Nm", "doc_id": "D0063"}
+{"q": "How often must V-411 be inspected?", "expected": "3 months", "doc_id": "D0064"}
+{"q": "What is the maximum operating pressure of E-253?", "expected": "205 bar", "doc_id": "D0065"}
+{"q": "What is the vibration alarm limit for K-242?", "expected": "11.2 mm/s", "doc_id": "D0066"}
+{"q": "How often must P-142 be inspected?", "expected": "24 months", "doc_id": "D0067"}
+{"q": "What is the vibration alarm limit for P-741?", "expected": "5.6 mm/s", "doc_id": "D0068"}
+{"q": "What is the seal bolt torque for K-648?", "expected": "124 Nm", "doc_id": "D0069"}
+{"q": "How often must V-340 be inspected?", "expected": "6 months", "doc_id": "D0070"}
+{"q": "What is the maximum operating pressure of P-590?", "expected": "216 bar", "doc_id": "D0071"}
+{"q": "What is the maximum operating pressure of V-360?", "expected": "179 bar", "doc_id": "D0072"}
+{"q": "What is the seal bolt torque for E-375?", "expected": "128 Nm", "doc_id": "D0073"}
+{"q": "Which lubricant grade does E-577 use?", "expected": "ISO VG 32", "doc_id": "D0074"}
+{"q": "Which lubricant grade does P-396 use?", "expected": "ISO VG 32", "doc_id": "D0075"}
+{"q": "What is the vibration alarm limit for C-176?", "expected": "4.5 mm/s", "doc_id": "D0076"}
+{"q": "What is the vibration alarm limit for K-939?", "expected": "7.1 mm/s", "doc_id": "D0077"}
+{"q": "How often must E-125 be inspected?", "expected": "3 months", "doc_id": "D0078"}
+{"q": "What is the maximum operating pressure of C-526?", "expected": "116 bar", "doc_id": "D0079"}
+{"q": "Which lubricant grade does V-959 use?", "expected": "ISO VG 32", "doc_id": "D0080"}
+{"q": "Which lubricant grade does P-502 use?", "expected": "ISO VG 32", "doc_id": "D0081"}
+{"q": "What is the maximum operating pressure of P-152?", "expected": "182 bar", "doc_id": "D0082"}
+{"q": "What is the maximum operating pressure of C-891?", "expected": "220 bar", "doc_id": "D0083"}
+{"q": "Which lubricant grade does P-150 use?", "expected": "ISO VG 100", "doc_id": "D0084"}
+{"q": "How often must K-230 be inspected?", "expected": "12 months", "doc_id": "D0085"}
+{"q": "How often must V-515 be inspected?", "expected": "9 months", "doc_id": "D0086"}
+{"q": "How often must C-176 be inspected?", "expected": "18 months", "doc_id": "D0087"}
+{"q": "How often must E-537 be inspected?", "expected": "18 months", "doc_id": "D0088"}
+{"q": "What is the maximum operating pressure of K-193?", "expected": "81 bar", "doc_id": "D0089"}
+{"q": "Which lubricant grade does E-492 use?", "expected": "ISO VG 46", "doc_id": "D0090"}
+{"q": "What is the maximum operating pressure of V-688?", "expected": "52 bar", "doc_id": "D0091"}
+{"q": "Which lubricant grade does V-354 use?", "expected": "ISO VG 100", "doc_id": "D0092"}
+{"q": "Which lubricant grade does C-133 use?", "expected": "ISO VG 100", "doc_id": "D0093"}
+{"q": "Which lubricant grade does K-975 use?", "expected": "ISO VG 100", "doc_id": "D0094"}
+{"q": "What is the seal bolt torque for K-798?", "expected": "132 Nm", "doc_id": "D0095"}
+{"q": "How often must P-901 be inspected?", "expected": "6 months", "doc_id": "D0096"}
+{"q": "Which lubricant grade does K-751 use?", "expected": "ISO VG 32", "doc_id": "D0097"}
+{"q": "How often must E-367 be inspected?", "expected": "18 months", "doc_id": "D0098"}
+{"q": "How often must V-423 be inspected?", "expected": "12 months", "doc_id": "D0099"}
+{"q": "What is the maximum operating pressure of E-821?", "expected": "34 bar", "doc_id": "D0100"}
+{"q": "Which lubricant grade does V-333 use?", "expected": "ISO VG 68", "doc_id": "D0101"}
+{"q": "Which lubricant grade does V-798 use?", "expected": "ISO VG 46", "doc_id": "D0102"}
+{"q": "What is the maximum operating pressure of E-305?", "expected": "216 bar", "doc_id": "D0103"}
+{"q": "What is the vibration alarm limit for V-211?", "expected": "9.0 mm/s", "doc_id": "D0104"}
+{"q": "How often must P-709 be inspected?", "expected": "12 months", "doc_id": "D0105"}
+{"q": "What is the seal bolt torque for P-826?", "expected": "63 Nm", "doc_id": "D0106"}
+{"q": "How often must C-437 be inspected?", "expected": "6 months", "doc_id": "D0107"}
+{"q": "What is the maximum operating pressure of E-959?", "expected": "104 bar", "doc_id": "D0108"}
+{"q": "What is the maximum operating pressure of V-182?", "expected": "127 bar", "doc_id": "D0109"}
+{"q": "Which lubricant grade does V-941 use?", "expected": "ISO VG 32", "doc_id": "D0110"}
+{"q": "What is the maximum operating pressure of C-431?", "expected": "208 bar", "doc_id": "D0111"}
+{"q": "What is the seal bolt torque for P-484?", "expected": "99 Nm", "doc_id": "D0112"}
+{"q": "What is the maximum operating pressure of K-447?", "expected": "89 bar", "doc_id": "D0113"}
+{"q": "What is the seal bolt torque for V-404?", "expected": "132 Nm", "doc_id": "D0114"}
+{"q": "Which lubricant grade does P-586 use?", "expected": "ISO VG 100", "doc_id": "D0115"}
+{"q": "What is the maximum operating pressure of C-108?", "expected": "230 bar", "doc_id": "D0116"}
+{"q": "What is the maximum operating pressure of V-571?", "expected": "220 bar", "doc_id": "D0117"}
+{"q": "Which lubricant grade does C-353 use?", "expected": "ISO VG 32", "doc_id": "D0118"}
+{"q": "What is the seal bolt torque for C-536?", "expected": "49 Nm", "doc_id": "D0119"}
+{"q": "Which lubricant grade does E-610 use?", "expected": "ISO VG 46", "doc_id": "D0120"}
+{"q": "What is the seal bolt torque for K-967?", "expected": "139 Nm", "doc_id": "D0121"}
+{"q": "What is the maximum operating pressure of V-855?", "expected": "70 bar", "doc_id": "D0122"}
+{"q": "What is the vibration alarm limit for C-388?", "expected": "5.6 mm/s", "doc_id": "D0123"}
+{"q": "How often must K-638 be inspected?", "expected": "24 months", "doc_id": "D0124"}
+{"q": "How often must P-586 be inspected?", "expected": "12 months", "doc_id": "D0125"}
+{"q": "What is the vibration alarm limit for P-294?", "expected": "11.2 mm/s", "doc_id": "D0126"}
+{"q": "What is the maximum operating pressure of E-717?", "expected": "218 bar", "doc_id": "D0127"}
+{"q": "What is the maximum operating pressure of P-477?", "expected": "56 bar", "doc_id": "D0128"}
+{"q": "What is the maximum operating pressure of P-938?", "expected": "124 bar", "doc_id": "D0129"}
+{"q": "Which lubricant grade does C-132 use?", "expected": "ISO VG 100", "doc_id": "D0130"}
+{"q": "How often must K-193 be inspected?", "expected": "12 months", "doc_id": "D0131"}
+{"q": "What is the maximum operating pressure of E-152?", "expected": "210 bar", "doc_id": "D0132"}
+{"q": "How often must V-759 be inspected?", "expected": "12 months", "doc_id": "D0133"}
+{"q": "What is the seal bolt torque for C-533?", "expected": "51 Nm", "doc_id": "D0134"}
+{"q": "What is the seal bolt torque for C-115?", "expected": "110 Nm", "doc_id": "D0135"}
+{"q": "How often must K-275 be inspected?", "expected": "9 months", "doc_id": "D0136"}
+{"q": "Which lubricant grade does P-492 use?", "expected": "ISO VG 46", "doc_id": "D0137"}
+{"q": "Which lubricant grade does P-722 use?", "expected": "ISO VG 32", "doc_id": "D0138"}
+{"q": "How often must K-966 be inspected?", "expected": "12 months", "doc_id": "D0139"}
+{"q": "Which lubricant grade does K-260 use?", "expected": "ISO VG 68", "doc_id": "D0140"}
+{"q": "What is the seal bolt torque for K-962?", "expected": "125 Nm", "doc_id": "D0141"}
+{"q": "What is the vibration alarm limit for E-415?", "expected": "5.6 mm/s", "doc_id": "D0142"}
+{"q": "What is the seal bolt torque for C-123?", "expected": "119 Nm", "doc_id": "D0143"}
+{"q": "Which lubricant grade does C-929 use?", "expected": "ISO VG 100", "doc_id": "D0144"}
+{"q": "Which lubricant grade does V-193 use?", "expected": "ISO VG 32", "doc_id": "D0145"}
+{"q": "What is the seal bolt torque for K-181?", "expected": "136 Nm", "doc_id": "D0146"}
+{"q": "What is the seal bolt torque for K-849?", "expected": "64 Nm", "doc_id": "D0147"}
+{"q": "What is the maximum operating pressure of P-953?", "expected": "176 bar", "doc_id": "D0148"}
+{"q": "What is the vibration alarm limit for C-360?", "expected": "9.0 mm/s", "doc_id": "D0149"}
