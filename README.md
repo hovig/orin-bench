@@ -65,6 +65,27 @@ ls build/bin/llama-server
 
 # Then start the server:
 ./build/bin/llama-server -hf bartowski/Llama-3.2-3B-Instruct-GGUF:Q4_K_M -ngl 99 -c 8192 --parallel 4 --host 127.0.0.1 --port 8080
+
+# if errors, run:
+mkdir -p ~/models && cd ~/models
+curl -L -C - -o Llama-3.2-3B-Instruct-Q4_K_M.gguf \
+  https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/main/Llama-3.2-3B-Instruct-Q4_K_M.gguf
+ls -lh Llama-3.2-3B-Instruct-Q4_K_M.gguf
+./build/bin/llama-server -m ~/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf -ngl 99 -c 8192 --parallel 4 --host 127.0.0.1 --port 8080
+
+# On a second terminal:
+curl -s http://127.0.0.1:8080/v1/models
+
+cd <path to>/llama.cpp
+./build/bin/llama-server -m ~/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf -ngl 99 -c 8192 --parallel 4 --host 127.0.0.1 --port 8080
+find ~ -maxdepth 3 -name llama-server -path '*build/bin*' 2>/dev/null
+<full path>/llama-server -m ~/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf -ngl 99 -c 8192 --parallel 4 --host 127.0.0.1 --port 8080
+curl -s http://127.0.0.1:8080/v1/models
+
+cd <path to>/orin-bench
+python3 gen_data.py
+tegrastats --interval 1000 --logfile tegrastats.log &
+python3 bench.py --label orin-nano-online --model local
 ```
 
 2. Start `llama-server` (command printed by the script).
@@ -73,6 +94,29 @@ ls build/bin/llama-server
    `python3 bench.py --label orin-nano-online --model local --hw-cost <price> --watts <avg from tegrastats> --cloud-in <usd/1M> --cloud-out <usd/1M>`
 5. Unplug the network, run the same command with `--label orin-nano-offline`.
 6. Record: model name and quantization, power mode, ambient notes, peak memory from tegrastats.
+
+Check [Results Page](/RESULTS.md)
+
+Next, capture power and run offline. The current tegrastats.log includes idle time, so start a fresh one for the offline run:
+
+```bash
+kill %1
+tegrastats --interval 1000 --logfile tegrastats-offline.log &
+```
+
+Unplug the network (Ethernet out, Wi-Fi off), keep the server running, then:
+
+```bash
+python3 bench.py --label orin-nano-offline --model local
+kill %1
+```
+
+Plug the network back in. Then get power and peak memory:
+
+```bash
+grep -o 'VDD_IN [0-9]*mW' tegrastats-offline.log | awk '{s+=$2;n++;if($2>m)m=$2} END{printf "avg %.1f W, max %.1f W\n", s/n/1000, m/1000}'
+grep -o 'RAM [0-9]*/' tegrastats-offline.log | tr -dc '0-9\n' | sort -n | tail -1
+```
 
 ## Fairness rules for the AMD run
 Same model family and quantization (for the like-for-like test), same data and seed, same `--top-k` and `--max-tokens`, temperature 0, same concurrency levels. Then add a second run with a larger model that only the 128 GB box can hold.
